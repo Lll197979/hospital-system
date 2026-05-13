@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(cd \"d:\\\\java\\\\hospital-system\" && mkdir -p server/src server/third_party server/data 2>&1)",
+      "Bash(curl -L -o httplib.h \"https://raw.githubusercontent.com/yhirose/cpp-httplib/v0.18.3/httplib.h\")"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe //c \"winget install --id MSYS2.MSYS2 --accept-package-agreements --accept-source-agreements 2>&1\")",
+      "Bash(cmd.exe //c \"dir /s /b \\\\\"C:\\\\Program Files*\\\\cmake*\\\\\" 2>nul | head -5\")",
+      "Bash(cmd.exe //c \"winget install --id Microsoft.VisualStudio.2022.BuildTools --accept-package-agreements --accept-source-agreements --override \\\\\"--wait --quiet --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended\\\\\" 2>&1\")",
+      "Bash(cmd.exe //c \"where gcc 2>nul & where g++ 2>nul & where clang 2>nul & where cl 2>nul & dir /b \\\\\"C:\\\\msys64\\\\usr\\\\bin\\\\g++.exe\\\\\" 2>nul & dir /b \\\\\"C:\\\\mingw64\\\\bin\\\\g++.exe\\\\\" 2>nul\")",
+      "Bash(cmd.exe //c \"dir /b /s C:\\\\msys64\\\\usr\\\\bin\\\\g++.exe 2>nul & dir /b /s C:\\\\mingw64\\\\bin\\\\g++.exe 2>nul & dir /b /s C:\\\\msys2\\\\usr\\\\bin\\\\g++.exe 2>nul & dir /b /s C:\\\\ProgramData\\\\chocolatey\\\\bin\\\\g++.exe 2>nul & dir /b /s C:\\\\tools\\\\msys64\\\\usr\\\\bin\\\\g++.exe 2>nul\")",
+      "Bash(cmd.exe //c \"winget list --name cmake 2>nul\")",
+      "Bash(cmd.exe //c \"dir /b \\\\\"C:\\\\Program Files\\\\CMake\\\\bin\\\\cmake.exe\\\\\" 2>nul\")"
+    ]
+  }
+}
